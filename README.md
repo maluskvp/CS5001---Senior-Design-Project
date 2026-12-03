@@ -261,6 +261,7 @@ The full project timeline, effort matrix, and risk register are in the [planning
 ---
 
 ## Self-Assessment Essays
+
 - [Abby Kraft]()
 - [Veronica Malusky]()
 - [Jake Martin]()
@@ -271,13 +272,14 @@ The full project timeline, effort matrix, and risk register are in the [planning
 ## Professional Biographies
 
 - [Abby Kraft](./bios/kraft-bio.md)
-- [Veronica Malusky](./bios/malusky_bio.md)
-- [Jake Martin](./bios/)
+- [Veronica Malusky](./bios/malusky-bio.md)
+- [Jake Martin](./bios/martin-bio.md)
 - [Sophia Munoz](./bios/munoz-bio.md)
 
 ---
 
 ## Project Budget
+
 This project has no budget, we have used React, Three.js and existing student hardware.
 
 ---
