@@ -35,4 +35,4 @@ Last updated 2026-12-02
 
 ## Summary
 
-Worked efficiently on individual parts assigned. Helped workload of others when could. Helped layout assignments when needed.
+This semester once we decided components I owned the Login/Signup component. As stated in our previous document regarding Milestones, since this is going to be the smallest effort I have been helping out on sections where I could and was needed. The longest task was the Design 2 where we really broke down our individual components, so it took longer when deciding how the responses, error handling, and overall steps.
