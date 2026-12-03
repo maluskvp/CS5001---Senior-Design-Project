@@ -315,7 +315,7 @@ This project has no budget, we have used React, Three.js and existing student ha
 │   └── Peer_Review_Notes.md        Feedback from two reviewing teams, with action items
 ├── Presentation/
 │   ├── WebBasedModelVisualizer_Presentation_Final.pptx Fall Design Presentation
-│   ├── WebBasedModelVisualizer_Presentation_Final.pdf   Fall Design Presentation deck
+│   ├── WebBasedModelVisualizer_Presentation_Final.pdf  Fall Design Presentation deck
 │   ├── Advisor_Feedback.md                             Advisor review of the draft deck
 │   └── Run_Sheet.md                                    Speakers, timing, anticipated questions, rehearsals, peer reviews
 └── notebooks/
